@@ -115,9 +115,9 @@ button, input, select, textarea { font: inherit; }
 .book-preview:empty { display: none; }
 .book-preview .bk-page {
   background: #fff; box-shadow: 0 4px 18px rgba(0,0,0,.18);
-  width: 100%; max-width: 780px; min-height: 200px; padding: 14px;
+  width: 100%; max-width: 780px; min-height: 296mm; flex: none; overflow: hidden; padding: 14px;
 }
-.book-preview .bk-page.land { max-width: 980px; }
+.book-preview .bk-page.land { max-width: 980px; min-height: 210mm; }
 
 /* ---------- projects ---------- */
 .project-row {
