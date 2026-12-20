@@ -196,7 +196,7 @@
   }
 
   /* ---------- validation: copies + editors ---------- */
-  var PAIR = { trivia: 1, tf: 1, emoji: 1, scramble: 1, price: 1, overunder: 1, thisorthat: 1, mostlikely: 1 };
+  var PAIR = { trivia: 1, tf: 1, emoji: 1, price: 1, overunder: 1, thisorthat: 1, mostlikely: 1 };
   function fail(msg, el) {
     var s = $('build-status'); if (s) s.textContent = '\u26a0\ufe0f ' + msg;
     if (el) { el.focus(); if (el.scrollIntoView) el.scrollIntoView({ block: 'center' }); }
@@ -257,7 +257,7 @@
           var right = parts.slice(1).join('|').trim();
           if (gid === 'tf' && !/^(true|false|t|f)$/i.test(right)) { openEditor(); return fail(gname + ': line ' + (j + 1) + ' answer must be True or False.', text); }
           if (gid === 'price' && !/\d/.test(right)) { openEditor(); return fail(gname + ': line ' + (j + 1) + ' needs a price with a number, e.g. Item | $12.', text); }
-          if (gid === 'overunder' && !/^(over|under)$/i.test(right)) { openEditor(); return fail(gname + ': line ' + (j + 1) + ' answer must be Over or Under.', text); }
+          if (gid === 'overunder' && !/^(over|under)\b/i.test(right)) { openEditor(); return fail(gname + ': line ' + (j + 1) + ' answer must be Over or Under.', text); }
         }
       }
     }
