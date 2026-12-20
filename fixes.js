@@ -177,7 +177,7 @@
       if (!val('in-business') && book && book.html) {
         book.html = book.html.replace(/Songlap Deals/g, '');
       }
-      return book;
+      if(book&&book.html&&oldSaid&&oldSaid.length>=2){ if(honoreeEntered) book.html=book.html.split('>'+oldSaid[0]+'<').join('>'+honoreeEntered.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'<'); if(partner) book.html=book.html.split('>'+oldSaid[1]+'<').join('>'+partner.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'<'); } return book;
     };
     PartyBook.__ptgWrapped = true;
   }
