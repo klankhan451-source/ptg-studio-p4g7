@@ -96,10 +96,10 @@
           </select>
         </label>
         <label class="field">Copies of each game card
-          <input id="in-copies" type="number" min="1" max="12" value="4">
+          <input id="in-copies" type="number" min="1" max="12" step="1" inputmode="numeric" value="4" required>
         </label>
         <label class="field">Your business / brand <span class="opt">(prints on the pack)</span>
-          <input id="in-business" type="text" value="Songlap Deals">
+          <input id="in-business" type="text" placeholder="Your business name (optional)">
         </label>
       </div>
       <div class="row checks">
@@ -155,7 +155,7 @@
     </section>
 
   </main>
-  <footer class="site-footer">Party Games Studio Pro · A Songlap Deals tool</footer>
+  <footer class="site-footer">Party Games Studio Pro · A Songlap Deals tool · <a href="licence.html">Commercial licence</a></footer>
 </div>
 
 <style id="book-style"></style>
@@ -163,6 +163,6 @@
 <script src="designs.js"></script>
 <script src="engine.js"></script>
 <script src="book.js"></script>
-<script src="app.js"></script>
+<script src="app.js"></script><script src="fixes.js"></script>
 </body>
 </html>
