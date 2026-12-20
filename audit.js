@@ -181,7 +181,7 @@
         var foot=card.querySelector('.gc-foot'); if(foot) card.insertBefore(name,foot); else card.appendChild(name); }
     });
     prev.querySelectorAll('.bk-guide .g-how').forEach(function(p){
-      if(p.querySelector('.audit-guide-meta')) return;
+      if(p.dataset.auditGuide) return; p.dataset.auditGuide='1';
       var b=p.querySelector('b'); var g=matchTitle(b?b.textContent:''); if(!g) return;
       var d=document.createElement('div'); d.className='audit-guide-meta';
       d.textContent=metaText(g)+' \u2022 Scoring: '+g.scoring+' \u2022 Answer key: '+g.answerKey;
