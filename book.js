@@ -385,7 +385,7 @@ function coverPage(pack, opts) {
     '<h2>' + esc(pack.occasion.tagline) + '</h2>' +
     '<div class="cov-meta">For ' + esc(pack.tokens.honoree) + dateLine + '<br>' +
     'Hosted by ' + esc(pack.tokens.host) + '</div>' +
-    '<div class="cov-inc">INCLUDES: ' + gameCount(pack) + ' games &amp; extras · host guide · answer keys</div>' +
+    '<div class="cov-inc">INCLUDES: ' + gameCount(pack) + ' games + bonus extras · host guide · answer keys</div>' +
     mini +
     '<div class="cov-band">Print · cut · play — everything in this pack matches, ready in minutes</div>' +
     '<div class="cov-biz">' + esc(opts.business || 'Songlap Deals') + '</div>' +
