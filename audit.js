@@ -168,7 +168,7 @@
     });
   }
   function decoratePreview(){
-    var prev=document.getElementById('preview'); if(!prev||!prev.querySelector('.bk-page')) return;
+    var prev=document.getElementById('book-preview'); if(!prev||!prev.querySelector('.bk-page')) return;
     cleanPreviewText(prev);
     prev.querySelectorAll('.gcard').forEach(function(card){
       if(card.closest('.cov-mini')||card.querySelector('.audit-meta')) return;
