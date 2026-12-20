@@ -151,7 +151,7 @@
   }
   function fieldVal(id){ var el=document.getElementById(id); return el?el.value.trim():''; }
   function cleanPreviewText(root){
-    var honoreeBlank=!fieldVal('f-honoree'), hostBlank=!fieldVal('f-host'), dateBlank=!fieldVal('f-date');
+    var honoreeBlank=!fieldVal('in-honoree'), hostBlank=!fieldVal('in-host'), dateBlank=!fieldVal('in-date');
     var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT), nodes=[];
     while(walker.nextNode()) nodes.push(walker.currentNode);
     nodes.forEach(function(n){ var v=n.nodeValue, orig=v;
@@ -210,9 +210,9 @@
     }
   }
   function decorateFields(){
-    var map={'f-honoree':'Name (leave blank for a write-in line)','f-host':'Host name (leave blank for a write-in line)','f-date':'Party date (leave blank for a write-in line)'};
+    var map={'in-honoree':'Name (leave blank for a write-in line)','in-host':'Host name (leave blank for a write-in line)','in-date':'Party date (leave blank for a write-in line)'};
     Object.keys(map).forEach(function(id){ var el=document.getElementById(id); if(el) el.placeholder=map[id]; });
-    var hon=document.getElementById('f-honoree');
+    var hon=document.getElementById('in-honoree');
     if(hon&&!document.querySelector('.audit-hint')){ var hint=document.createElement('div'); hint.className='audit-hint';
       hint.textContent='Tip: leave a name or the date blank and the printed pack gets a neat write-in line instead of a made-up name.';
       hon.parentNode.appendChild(hint); }
